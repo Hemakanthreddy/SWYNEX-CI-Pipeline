@@ -47,4 +47,3 @@ jobs:
         with:
           name: swynex-calc-dist
           path: dist/
-EOF
