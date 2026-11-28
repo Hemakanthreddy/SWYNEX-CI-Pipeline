@@ -24,7 +24,11 @@ def power(a: float, b: float) -> float:
 
 
 OPERATIONS: dict[str, Callable[[float, float], float]] = {
-    "+": add, "-": subtract, "*": multiply, "/": divide, "^": power,
+    "+": add,
+    "-": subtract,
+    "*": multiply,
+    "/": divide,
+    "^": power,
 }
 
 
